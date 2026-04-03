@@ -238,7 +238,7 @@ This project demonstrates:
 
 ## 👨‍💻 Author
 
-** Nitish **
+* Nitish
 
 ---
 
